@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter un achat</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ajouter un achat</h1>
+    <% if (locals.erreurs && erreurs.length > 0) { %>
+      <div class="error-message">
+        <ul>
+          <% erreurs.forEach(erreur => { %>
+            <li><%= erreur %></li>
+          <% }); %>
+        </ul>
+      </div>
+    <% } %>
+    <form action="/ajout" method="POST">
+      <div class="form-group">
+        <label for="nomProduit">Nom du produit :</label>
+        <input type="text" id="nomProduit" name="nomProduit" required>
+      </div>
+      <div class="form-group">
+        <label for="prix">Prix :</label>
+        <input type="number" id="prix" name="prix" step="0.01" required>
+      </div>
+      <div class="form-group">
+        <label for="dateAchat">Date d'achat :</label>
+        <input type="date" id="dateAchat" name="dateAchat" required>
+      </div>
+      <button type="submit" class="btn">Enregistrer</button>
+    </form>
+    <a href="/" class="btn">Retour à l'accueil</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "app-suivi-achats-mvc",
+  "version": "1.0.0",
+  "description": "Application de gestion des achats",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0"
+  }
+}

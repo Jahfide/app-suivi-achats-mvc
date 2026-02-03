@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Top Produit</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Produit le plus acheté</h1>
+    <% if (topProduit) { %>
+      <p>Le produit le plus acheté est : <strong><%= topProduit %></strong></p>
+    <% } else { %>
+      <p>Aucun achat disponible pour calculer le top produit.</p>
+    <% } %>
+    <a href="/" class="btn">Retour à l'accueil</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Historique des achats</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Historique des achats</h1>
+    <% if (achats.length > 0) { %>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Produit</th>
+            <th>Prix</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% achats.forEach(achat => { %>
+            <tr>
+              <td><%= achat.nomProduit %></td>
+              <td><%= achat.prix %> €</td>
+              <td><%= achat.dateAchat %></td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    <% } else { %>
+      <p>Aucun achat disponible.</p>
+    <% } %>
+    <a href="/" class="btn">Retour à l'accueil</a>
+  </div>
+</body>
+</html>
